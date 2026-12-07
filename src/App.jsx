@@ -1,8 +1,37 @@
 import './App.css'
+import About from './components/about'
+import Achievements from './components/achievements'
+import Banner from './components/banner'
+import Experience from './components/experience'
+import Header from './components/navbar'
+import Projects from './components/projects'
+import Skills from './components/skills'
 
 function App() {
   return (
-    <div>Test</div>
+    <div>
+      <div className='w-100'>
+        <Header />
+      </div>
+      <div className="w-100 theme-bg py-3">
+        <Banner />
+      </div>
+      <div className="w-100 py-3" id="about">
+        <About />
+      </div>
+      <div className="w-100 py-3" id="skills">
+        <Skills />
+      </div>
+      <div className="w-100 py-3" id="experience">
+        <Experience />
+      </div>
+      <div className="w-100 py-3" id="projects">
+        <Projects />
+      </div>
+      <div className="w-100 py-3">
+        <Achievements />
+      </div>
+    </div>
   )
 }
 

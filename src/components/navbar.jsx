@@ -1,0 +1,25 @@
+import Container from 'react-bootstrap/Container';
+import Nav from 'react-bootstrap/Nav';
+import Navbar from 'react-bootstrap/Navbar';
+import NavDropdown from 'react-bootstrap/NavDropdown';
+
+export default function Header() {
+  return (
+    <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary">
+      <Container>
+        <Navbar.Brand href="#home" className='f-dark fw-semibold'>Bala Sabarish S</Navbar.Brand>
+        <Navbar.Toggle aria-controls="responsive-navbar-nav" />
+        <Navbar.Collapse id="responsive-navbar-nav">
+          <Nav className="ms-auto">
+            <Nav.Link href="#about" className='f-middle fw-semibold'>About</Nav.Link>
+            <Nav.Link href="#skills" className='f-middle fw-semibold'>Skills</Nav.Link>
+            <Nav.Link href="#experience" className='f-middle fw-semibold'>Experience</Nav.Link>
+            <Nav.Link href="#projects" className='f-middle fw-semibold'>Projects</Nav.Link>
+            <Nav.Link href="#contact" className='f-middle fw-semibold'>Contacts</Nav.Link>
+          </Nav>
+          
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
+  );
+}

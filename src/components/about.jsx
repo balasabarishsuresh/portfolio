@@ -1,0 +1,37 @@
+export default function About(props) {
+
+    const badges = [
+        "Frontend Application Development",
+        "REST API Integration",
+        "Industrial IoT (IIoT) Solutions",
+        "Real-Time Data Acquisition",
+        "WebSocket & MQTT Communication",
+        "Desktop Application Development",
+        "Data Visualization & Dashboards",
+        "MVC Architecture"
+    ]
+
+    return (
+        <div className="container py-3">
+            <p className="m-0 f-middle mb-3 fw-semibold">PROFESSIONAL SUMMARY</p>
+            <h1 className="m-0 f-dark mb-3 fw-semibold">About</h1>
+            <p className="m-0 fs-5 f-std">
+                Frontend Developer and Industrial Automation & IIoT Engineer with 5 years of experience building applications for industrial production lines and monitoring systems.
+                Skilled in React.js, Next.js, Node.js, Express.js, C# WPF, and Electron.js, with real-time communication using WebSocket (Socket.IO), MQTT and data visualization.
+                Integrates software with industrial systems for clients including ABB, Schneider, Bosch, Titan (TEAL), and WENDT India.
+            </p>
+            <p className="m-0 f-middle mb-3 fw-semibold mt-5">CORE COMPETENCIES</p>
+            <div className="d-flex flex-wrap py-2 w-100 mt-0">
+                {
+                    badges.map((e, i) => {
+                        return (
+                            <span key={i} className="badge badge-bg rounded f-std me-2 my-2 fw-semibold fs-6 py-2">
+                                {e}
+                            </span>
+                        )
+                    })
+                }
+            </div>
+        </div>
+    )
+}
