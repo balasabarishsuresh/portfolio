@@ -1,3 +1,5 @@
+import { MdWork } from "react-icons/md";
+
 export default function Experience(props) {
 
     const points = [
@@ -11,12 +13,12 @@ export default function Experience(props) {
     ]
 
     return (
-        <div className="container py-3">
+        <div className="container py-3 mb-3">
             <p className="m-0 f-middle mb-3 fw-semibold">PROFESSIONAL EXPERIENCE</p>
             <h1 className="m-0 f-dark mb-3 fw-semibold">Experience</h1>
-            <div className="border rounded-4 w-100 px-4 py-3">
+            <div className="border rounded-2 w-100 px-4 py-3">
                 <div className="w-100 align-items-center d-flex flex-wrap">
-                    <h3 className="m-0 f-dark mb-3 fw-semibold mt-2 me-auto">Hawfinch Technologies Private Limited</h3>
+                    <h3 className="m-0 f-dark mb-3 fw-semibold mt-2 me-auto d-flex align-items-center"><MdWork className="me-1 fs-3 p-0 m-0"/>Hawfinch Technologies Private Limited</h3>
                     <p className="m-0 fs-5 f-middle mb-3 fw-semibold">December 2021 – Present</p>
                 </div>
                 <h5 className="m-0 f-std mb-4">Frontend Developer | Industrial Automation & IIoT Engineer · Tamil Nadu, India</h5>

@@ -15,7 +15,7 @@ export default function Header() {
             <Nav.Link href="#skills" className='f-middle fw-semibold'>Skills</Nav.Link>
             <Nav.Link href="#experience" className='f-middle fw-semibold'>Experience</Nav.Link>
             <Nav.Link href="#projects" className='f-middle fw-semibold'>Projects</Nav.Link>
-            <Nav.Link href="#contact" className='f-middle fw-semibold'>Contacts</Nav.Link>
+            <Nav.Link href="#contact" className='f-middle fw-semibold'>Contact</Nav.Link>
           </Nav>
           
         </Navbar.Collapse>

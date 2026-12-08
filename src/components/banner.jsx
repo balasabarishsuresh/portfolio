@@ -9,7 +9,7 @@ export default function Banner(props){
                 <a href="#projects" className="btn btn-lg btn-bg mx-1">
                     View Projects
                 </a>
-                <a href="#projects" className="btn btn-lg btn-outline mx-1" style={{border:"1px solid #6fd3d3", color:"#6fd3d3"}}>
+                <a href="#contact" className="btn btn-lg btn-outline mx-1" style={{border:"1px solid #6fd3d3", color:"#6fd3d3"}}>
                     Contact Me
                 </a>
             </div>
