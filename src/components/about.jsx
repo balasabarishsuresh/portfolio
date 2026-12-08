@@ -17,7 +17,7 @@ export default function About(props) {
     const [downloading, setDownloading] = useState(false);
 
     const handleDownload = async () => {
-        const url = "public/Bala_Sabarish_S_Frontend_Developer.pdf";
+        const url = "/Bala_Sabarish_S_Frontend_Developer.pdf";
         const fileName = "Bala_Sabarish_S_Frontend_Developer.pdf";
         setDownloading(true);
         try {
