@@ -10,8 +10,8 @@ import Skills from './components/skills'
 
 function App() {
   return (
-    <div>
-      <div className='w-100'>
+    <div className='position-relative'>
+      <div className='w-100 position-sticky top-0'>
         <Header />
       </div>
       <div className="w-100 theme-bg py-3">

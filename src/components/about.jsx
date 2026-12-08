@@ -1,3 +1,6 @@
+import { MdOutlineFileDownload } from "react-icons/md";
+import { useState } from "react";
+
 export default function About(props) {
 
     const badges = [
@@ -9,7 +12,35 @@ export default function About(props) {
         "Desktop Application Development",
         "Data Visualization & Dashboards",
         "MVC Architecture"
-    ]
+    ];
+
+    const [downloading, setDownloading] = useState(false);
+
+    const handleDownload = async () => {
+        const url = "public/Bala_Sabarish_S_Frontend_Developer.pdf";
+        const fileName = "Bala_Sabarish_S_Frontend_Developer.pdf";
+        setDownloading(true);
+        try {
+            const response = await fetch(url);
+            if (!response.ok) {
+                throw new Error("Could not download PDF");
+            }
+
+            const blob = await response.blob();
+            const objectUrl = URL.createObjectURL(blob);
+
+            const link = document.createElement("a");
+            link.href = objectUrl;
+            link.download = fileName;
+            document.body.appendChild(link);
+            link.click();
+
+            link.remove();
+            URL.revokeObjectURL(objectUrl);
+        } finally {
+            setDownloading(false);
+        }
+    };
 
     return (
         <div className="container py-3">
@@ -32,6 +63,14 @@ export default function About(props) {
                     })
                 }
             </div>
+            <button
+                disabled={downloading}
+                className="btn btn-md theme-bg text-light mt-3 d-flex flex-row align-items-center justify-content-center"
+                onClick={handleDownload}
+                style={{ width: "fit-content" }}
+            >
+                <MdOutlineFileDownload className="me-1 fs-5" /> {downloading ? "Downloading..." : "Download Resume"}
+            </button>
         </div>
     )
 }

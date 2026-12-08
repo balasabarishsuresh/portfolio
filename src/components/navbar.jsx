@@ -5,7 +5,7 @@ import NavDropdown from 'react-bootstrap/NavDropdown';
 
 export default function Header() {
   return (
-    <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary">
+    <Navbar collapseOnSelect expand="lg" className="bg-body-tertiary shadow">
       <Container>
         <Navbar.Brand href="#home" className='f-dark fw-semibold'>Bala Sabarish S</Navbar.Brand>
         <Navbar.Toggle aria-controls="responsive-navbar-nav" />

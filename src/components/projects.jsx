@@ -260,7 +260,7 @@ export default function Projects(props) {
                 <Modal.Body className='' style={{ backgroundColor: "#ffffff" }}>
                     <div className="container">
                         <p className='m-0 my-3 fs-6 fw-semibold f-middle'>CLIENT</p>
-                        <img src={pick?.logo} alt={pick?.client} className='my-3' style={{ height: "calc(5em + 1vmin)" }} />
+                        <img src={pick?.logo} alt={pick?.client} className='my-3' style={{ height: "calc(4em + 1vmin)" }} />
                         {/* <p className='m-0 my-3 fs-2 fw-semibold f-dark text-uppercase'>{pick?.client}</p> */}
                         <p className='m-0 my-3 fs-6 fw-semibold f-middle'>PROJECT</p>
                         <h2 className='m-0 my-3 fw-semibold f-dark'>{pick?.title}</h2>
