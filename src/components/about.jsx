@@ -17,8 +17,10 @@ export default function About(props) {
     const [downloading, setDownloading] = useState(false);
 
     const handleDownload = async () => {
-        const url = "/Bala_Sabarish_S_Frontend_Developer.pdf";
+        const baseUrl = import.meta.env.BASE_URL || "/";
+        const normalizedBase = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
         const fileName = "Bala_Sabarish_S_Frontend_Developer.pdf";
+        const url = `${normalizedBase}${fileName}`;
         setDownloading(true);
         try {
             const response = await fetch(url);
