@@ -19,7 +19,7 @@ export default function About(props) {
     const handleDownload = async () => {
         const baseUrl = import.meta.env.BASE_URL || "/";
         const normalizedBase = baseUrl.endsWith("/") ? baseUrl : `${baseUrl}/`;
-        const fileName = "Bala_Sabarish_S_Frontend_Developer.pdf";
+        const fileName = "portfolio/Bala_Sabarish_S_Frontend_Developer.pdf";
         const url = `${normalizedBase}${fileName}`;
         setDownloading(true);
         try {
