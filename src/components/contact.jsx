@@ -12,7 +12,7 @@ export default function Contact(props) {
                     <MdEmail className="me-2 fs-3" />balasabari.ss74@gmail.com
                 </a>
                 <a className="m-0 f-light fs-5 me-4 mt-2">
-                    <FaPhoneSquareAlt className="me-2 fs-4" />9597907369
+                    <FaPhoneSquareAlt className="me-2 fs-4" />+91-9597907369
                 </a>
                 <a href="https://linkedin.com/in/bala-sabarish-71239b215" target="blank" className="m-0 fs-5 f-light mt-2">
                     <FaLinkedin className="me-2 fs-4" />linkedin.com/in/bala-sabarish-71239b215
