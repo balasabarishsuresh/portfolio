@@ -8,13 +8,13 @@ export default function Contact(props) {
             <p className="m-0 f-light mb-3 mt-3 fw-semibold">GET IN TOUCH</p>
             <h1 className="m-0 text-light mb-3 fw-semibold">Contact</h1>
             <div className="d-flex flex-wrap pb-3">
-                <a className="m-0 f-light fs-5 me-4 mt-2">
+                <a className="m-0 f-light fs-5 me-4 mt-2 contact-link" href="mailto:balasabari.ss74@gmail.com">
                     <MdEmail className="me-2 fs-3" />balasabari.ss74@gmail.com
                 </a>
-                <a className="m-0 f-light fs-5 me-4 mt-2">
-                    <FaPhoneSquareAlt className="me-2 fs-4" />+91-9597907369
+                <a className="m-0 f-light fs-5 me-4 mt-2 contact-link" href="tel:+919597907369">
+                    <FaPhoneSquareAlt className="me-2 fs-4" />+91 9597907369
                 </a>
-                <a href="https://linkedin.com/in/bala-sabarish-71239b215" target="blank" className="m-0 fs-5 f-light mt-2">
+                <a href="https://linkedin.com/in/bala-sabarish-71239b215" target="blank" className="m-0 fs-5 f-light mt-2 contact-link">
                     <FaLinkedin className="me-2 fs-4" />linkedin.com/in/bala-sabarish-71239b215
                 </a>
             </div>

@@ -14,7 +14,7 @@ function App() {
       <div className='w-100 position-sticky top-0'>
         <Header />
       </div>
-      <div className="w-100 theme-bg py-3">
+      <div className="w-100 theme-bg py-3" id="home">
         <Banner />
       </div>
       <div className="w-100 py-3" id="about">
