@@ -205,7 +205,7 @@ export default function Projects(props) {
         <div className="container py-3">
             <p className="m-0 f-middle mb-3 fw-semibold">PROJECT HIGHLIGHTS</p>
             <h1 className="m-0 f-dark mb-3 fw-semibold">Client Projects</h1>
-            <div className="w-100 row">
+            <div className="w-100 row mx-0">
                 {
                     clientProj?.map((e, i) => {
                         return (
@@ -230,7 +230,7 @@ export default function Projects(props) {
                 }
             </div>
             <h3 className="m-0 f-dark mb-3 mt-5 fw-semibold">Internal Projects</h3>
-            <div className="w-100 row">
+            <div className="w-100 row mx-0">
                 {
                     internalProj?.map((e, i) => {
                         return (
