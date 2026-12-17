@@ -11,13 +11,13 @@ export default function Header() {
         <Navbar.Toggle aria-controls="responsive-navbar-nav" />
         <Navbar.Collapse id="responsive-navbar-nav">
           <Nav className="ms-auto">
-            <Nav.Link href="#about" className='f-middle fw-semibold'>About</Nav.Link>
-            <Nav.Link href="#skills" className='f-middle fw-semibold'>Skills</Nav.Link>
-            <Nav.Link href="#experience" className='f-middle fw-semibold'>Experience</Nav.Link>
-            <Nav.Link href="#projects" className='f-middle fw-semibold'>Projects</Nav.Link>
-            <Nav.Link href="#contact" className='f-middle fw-semibold'>Contact</Nav.Link>
+            <Nav.Link href="#about" className='f-middle fw-semibold container-link'>About</Nav.Link>
+            <Nav.Link href="#skills" className='f-middle fw-semibold container-link'>Skills</Nav.Link>
+            <Nav.Link href="#experience" className='f-middle fw-semibold container-link'>Experience</Nav.Link>
+            <Nav.Link href="#projects" className='f-middle fw-semibold container-link'>Projects</Nav.Link>
+            <Nav.Link href="#contact" className='f-middle fw-semibold container-link'>Contact</Nav.Link>
           </Nav>
-          
+
         </Navbar.Collapse>
       </Container>
     </Navbar>
