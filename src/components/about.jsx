@@ -49,7 +49,7 @@ export default function About(props) {
             <p className="m-0 f-middle mb-3 fw-semibold">PROFESSIONAL SUMMARY</p>
             <h1 className="m-0 f-dark mb-3 fw-semibold">About</h1>
             <p className="m-0 fs-5 f-std">
-                Frontend Developer and Industrial Automation & IIoT Engineer with 5 years of experience building applications for industrial production lines and monitoring systems.
+                Frontend Developer and Industrial SCADA & IIoT Application Developer with 5 years of experience building applications for industrial production lines and monitoring systems.
                 Skilled in React.js, Next.js, Node.js, Express.js, C# WPF, and Electron.js, with real-time communication using WebSocket (Socket.IO), MQTT and data visualization.
                 Integrates software with industrial systems for clients including ABB, Schneider, Bosch, Titan (TEAL), and WENDT India.
             </p>
@@ -67,7 +67,7 @@ export default function About(props) {
             </div>
             <button
                 disabled={downloading}
-                className="btn btn-md theme-bg text-light mt-3 d-flex flex-row align-items-center justify-content-center"
+                className="btn btn-md download-btn theme-bg text-light mt-3 d-flex flex-row align-items-center justify-content-center"
                 onClick={handleDownload}
                 style={{ width: "fit-content" }}
             >

@@ -6,7 +6,7 @@ export default function Experience(props) {
         {
             company: "Hawfinch Technologies Private Limited",
             duration: "December 2021 – Present",
-            role: "Frontend Developer | Industrial Automation & IIoT Engineer",
+            role: "Frontend Developer | Industrial SCADA & IIoT Application Developer",
             location: "Hosur, Tamil Nadu, India",
             highlights: [
                 "Developed and maintained frontend applications for industrial automation and IIoT clients.",

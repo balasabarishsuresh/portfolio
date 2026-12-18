@@ -6,6 +6,11 @@
     color: #314151 !important;
 }
 
+.download-btn:hover {
+    background-color: #455A64 !important;
+    scale: 1.015 !important;
+}
+
 .f-middle {
     color: #0B6E73 !important
 }
